@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Les copains//Open bar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:canon-pinou@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T120000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Pinou ! Il choisit\, softs interd
+ its
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Pinou ! Il choisit\, softs in
+ terdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-bouds@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T130000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Bouds ! Il choisit\, softs interd
+ its
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Bouds ! Il choisit\, softs in
+ terdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-tino@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T140000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Tino ! Il choisit\, softs interdi
+ ts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Tino ! Il choisit\, softs int
+ erdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-brko@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T150000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Brko ! Il choisit\, softs interdi
+ ts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Brko ! Il choisit\, softs int
+ erdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-duds@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T160000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Duds ! Il choisit\, softs interdi
+ ts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Duds ! Il choisit\, softs int
+ erdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-chino@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T170000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Chino ! Il choisit\, softs interd
+ its
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Chino ! Il choisit\, softs in
+ terdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-toinou@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T180000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Toinou ! Il choisit\, softs inter
+ dits
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Toinou ! Il choisit\, softs i
+ nterdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-matty@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T190000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Matty ! Il choisit\, softs interd
+ its
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Matty ! Il choisit\, softs in
+ terdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-bino@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T200000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Bino ! Il choisit\, softs interdi
+ ts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Bino ! Il choisit\, softs int
+ erdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-zazou@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T210000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Zazou ! Il choisit\, softs interd
+ its
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Zazou ! Il choisit\, softs in
+ terdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-patou@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T220000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Patou ! Il choisit\, softs interd
+ its
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Patou ! Il choisit\, softs in
+ terdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:canon-gamin@lescopains
+DTSTAMP:20261223T100000Z
+DTSTART:20261226T230000
+DURATION:PT10M
+SUMMARY:🍷 Quentin\, paye un verre à Gamin ! Il choisit\, softs interd
+ its
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍷 Quentin\, paye un verre à Gamin ! Il choisit\, softs in
+ terdits
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR
